@@ -14,7 +14,7 @@ Inside rxJava `subscribeOn()` method call required `BaseSchedulerProvider` metho
 Inside rxJava `observeOn()` method call required `BaseSchedulerProvider` method.<br/>
 
 ### AutoDisposable
-Initialize **`AutoDisposable`** object in the class where you plan to use jxJava.<br/>
+Initialize [AutoDisposable](https://github.com/aliceapps/RxJavaUtils/wiki/AutoDisposable) object in the class where you plan to use jxJava.<br/>
 You can initialize it with any object that contains lifecycle. Examples:<br/>
 `AutoDisposable autoDisposable = new AutoDisposable(activity.getLifecycle());`<br/>
 `AutoDisposable autoDisposable = new AutoDisposable(fragment.getLifecycle());`<br/><br/>
