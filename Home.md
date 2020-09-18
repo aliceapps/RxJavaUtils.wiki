@@ -9,7 +9,7 @@ Currently the library contains:
 Initialize [BaseSchedulerProvider](https://github.com/aliceapps/RxJavaUtils/wiki/BaseSchedulerProvider) object in the class where you plan to use jxJava.<br/>
 You can initialize it directly in the class like this:<br/>
 `BaseSchedulerProvider provider = new MainSchedulerProvider();`<br/><br/>
-You can also use `Dagger` or `Hilt` for initialization. Hilt example is here.<br/>
+You can also use `Dagger` or `Hilt` for initialization. Hilt example is [here](https://github.com/aliceapps/RxJavaUtils/wiki/Hilt-initialization-example).<br/>
 Inside rxJava `subscribeOn()` method call required `BaseSchedulerProvider` method.<br/>
 Inside rxJava `observeOn()` method call required `BaseSchedulerProvider` method.<br/>
 
