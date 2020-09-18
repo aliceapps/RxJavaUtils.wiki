@@ -6,7 +6,7 @@ Currently the library contains:
 
 ## How to implement
 ### BaseSchedulerProvider
-Initialize **`BaseSchedulerProvider`** object in the class where you plan to use jxJava.<br/>
+Initialize [BaseSchedulerProvider](https://github.com/aliceapps/RxJavaUtils/wiki/BaseSchedulerProvider) object in the class where you plan to use jxJava.<br/>
 You can initialize it directly in the class like this:<br/>
 `BaseSchedulerProvider provider = new MainSchedulerProvider();`<br/><br/>
 You can also use `Dagger` or `Hilt` for initialization. Hilt example is here.<br/>
